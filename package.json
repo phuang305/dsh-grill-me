@@ -1,0 +1,46 @@
+{
+  "name": "dsh-grill-me",
+  "version": "0.1.0",
+  "description": "Adds /grill-me and /grill-plan to DeepSeek Harness: the agent inspects the codebase, interviews you one question at a time, and only then starts work or presents a plan for approval.",
+  "type": "module",
+  "license": "MIT",
+  "author": "phuang305",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phuang305/dsh-grill-me.git"
+  },
+  "homepage": "https://github.com/phuang305/dsh-grill-me#readme",
+  "bugs": {
+    "url": "https://github.com/phuang305/dsh-grill-me/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "antigravity",
+    "grill-me",
+    "interview",
+    "requirements",
+    "plan",
+    "slash-command"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

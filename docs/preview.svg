@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Interview flow: a request becomes one question with a recommended answer, then a confirmed decision list">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- the request -->
+    <rect x="32" y="118" width="104" height="64" rx="12" fill="#64748B" fill-opacity="0.10" stroke="#7C93B8" stroke-width="2"/>
+    <path d="M52 182 52 194 64 182" stroke="#7C93B8" stroke-width="2"/>
+    <circle cx="56" cy="150" r="9" fill="#7C93B8" fill-opacity="0.85" stroke="none"/>
+    <path d="M74 144h46" stroke="#7C93B8" stroke-width="3"/>
+    <path d="M74 156h34" stroke="#7C93B8" stroke-width="3" opacity="0.7"/>
+
+    <!-- to the question -->
+    <path d="M150 150h26" stroke="#64748B" stroke-width="2.5"/>
+    <path d="M170 144 178 150 170 156" stroke="#64748B" stroke-width="2.5"/>
+
+    <!-- one question, recommendation first -->
+    <rect x="196" y="64" width="252" height="182" rx="14" fill="#64748B" fill-opacity="0.07" stroke="#7C93B8" stroke-width="2"/>
+    <rect x="212" y="80" width="118" height="14" rx="7" fill="#7C93B8" fill-opacity="0.55" stroke="none"/>
+
+    <rect x="212" y="112" width="220" height="34" rx="9" fill="#3B82F6" fill-opacity="0.16" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="228" cy="129" r="6" fill="#3B82F6" stroke="none"/>
+    <rect x="242" y="124" width="146" height="10" rx="5" fill="#3B82F6" fill-opacity="0.55" stroke="none"/>
+    <path d="M398 126l4 5 8-10" stroke="#059669" stroke-width="2.6"/>
+
+    <rect x="212" y="154" width="220" height="34" rx="9" fill="#64748B" fill-opacity="0.10" stroke="#7C93B8" stroke-width="1.6"/>
+    <circle cx="228" cy="171" r="6" fill="none" stroke="#7C93B8" stroke-width="2"/>
+    <rect x="242" y="166" width="128" height="10" rx="5" fill="#64748B" fill-opacity="0.45" stroke="none"/>
+
+    <rect x="212" y="196" width="220" height="34" rx="9" fill="#64748B" fill-opacity="0.10" stroke="#7C93B8" stroke-width="1.6"/>
+    <circle cx="228" cy="213" r="6" fill="none" stroke="#7C93B8" stroke-width="2"/>
+    <rect x="242" y="208" width="152" height="10" rx="5" fill="#64748B" fill-opacity="0.45" stroke="none"/>
+
+    <!-- to the agreed decisions -->
+    <path d="M458 150h18" stroke="#64748B" stroke-width="2.5"/>
+    <path d="M470 144 478 150 470 156" stroke="#64748B" stroke-width="2.5"/>
+
+    <rect x="486" y="88" width="122" height="124" rx="12" fill="none" stroke="#7C93B8" stroke-width="1.8"/>
+    <path d="M500 114l4 5 8-10" stroke="#059669" stroke-width="2.4"/>
+    <path d="M518 114h74" stroke="#7C93B8" stroke-width="2.2"/>
+    <path d="M500 150l4 5 8-10" stroke="#059669" stroke-width="2.4"/>
+    <path d="M518 150h62" stroke="#7C93B8" stroke-width="2.2" opacity="0.8"/>
+    <path d="M500 186l4 5 8-10" stroke="#059669" stroke-width="2.4"/>
+    <path d="M518 186h68" stroke="#7C93B8" stroke-width="2.2" opacity="0.8"/>
+  </g>
+</svg>

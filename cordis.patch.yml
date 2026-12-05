@@ -1,0 +1,4 @@
+# The /grill-me bundle: one Host plugin that adds the `grill-me` slash command.
+- insert:
+    - id: dsh-grill-me
+      name: 'dsh-grill-me'

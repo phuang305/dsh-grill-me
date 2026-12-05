@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Grill me",
+    "description": "Adds the /grill-me command to the message composer: the agent inspects your codebase itself, then interviews you one question at a time — each with a recommended answer first — and only then starts work. /grill-plan runs the same interview and then presents a written plan to approve before anything changes. Turning the plugin off removes both commands; nothing else changes.",
+    "detail": "docs/DETAIL.md"
+  }
+}
